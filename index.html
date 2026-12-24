@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <title>Zherui Zhou · 周哲锐</title>
+  <meta name="description" content="Zherui Zhou studies neural computation, dynamical systems and mechanism identification at Fudan University.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <script>
+  try {
+    const pref = localStorage.getItem('zz-theme');
+    document.documentElement.dataset.theme = pref || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+    document.documentElement.lang = localStorage.getItem('zz-lang') || 'en';
+  } catch {}
+  </script>
+  <link href="styles.css" rel="stylesheet">
+  <script defer src="art.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 48 48"><g transform="rotate(-18 24 24)" stroke-width="1.7"><ellipse cx="24" cy="24" rx="22" ry="8.4"/><ellipse cx="24" cy="24" rx="22" ry="8.4" transform="rotate(48 24 24)"/><ellipse cx="24" cy="24" rx="22" ry="8.4" transform="rotate(-48 24 24)"/></g><circle cx="24" cy="24" r="2.2" fill="currentColor"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 13a9 9 0 1 1-9.9-9.9A7 7 0 0 0 20.9 13Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z M14 2v6h6 M8 12h8m-8 4h6"/></symbol>
+  <symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7A11.5 11.5 0 0 0 8.36 23.1c.58.1.79-.25.79-.56v-2.15c-3.2.7-3.87-1.35-3.87-1.35-.52-1.33-1.28-1.68-1.28-1.68-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.47.11-3.05 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.15c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+  <symbol id="orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11.5" fill="currentColor" stroke="none"/><g stroke="var(--paper)" stroke-width="1.65"><path d="M7 10.6v6.5 M11 7.3v9.5h2.4c6.4 0 6.4-9.5 0-9.5Z" stroke-linecap="butt"/><circle cx="7" cy="7.5" r=".38"/></g></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.5" d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4v16l13-8Z"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1"/></symbol>
+</svg>
+<a href="#about" class="skip" data-cn="跳转到正文">Skip to content</a>
+<header id="top">
+  <div class="shell bar">
+    <a class="brand" href="#about"><svg class="logo"><use href="#mark"/></svg>Zherui Zhou</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#about" aria-current="location" data-cn="简介">About</a>
+      <a href="#research" data-cn="研究">Research</a>
+      <a href="#publications" data-cn="论文">Publications</a>
+      <a href="#patents" data-cn="专利">Patents</a>
+      <a href="#experience" data-cn="经历">Experience</a>
+    </nav>
+    <div class="controls">
+      <button id="translate" aria-label="切换到中文" title="中文">中</button>
+      <button id="scheme" aria-label="Toggle color theme"><svg><use href="#moon"/></svg></button>
+      <button id="hamburger" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg><use href="#menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main class="shell">
+  <section class="hero" id="about" aria-labelledby="name">
+    <div class="intro">
+      <h1 id="name">Zherui Zhou <span lang="zh-CN">周哲锐</span></h1>
+      <p class="field" data-cn="计算与理论神经科学">Computational &amp; Theoretical Neuroscience</p>
+      <div class="bio">
+        <p class="english">I’m an undergraduate at <a href="https://www.fudan.edu.cn/en/" target="_blank" rel="noopener">Fudan University</a> in Shanghai, studying mathematics and artificial intelligence.</p>
+        <p class="chinese">我在<a href="https://www.fudan.edu.cn/" target="_blank" rel="noopener">复旦大学</a>攻读数学与应用数学和人工智能双学士学位。</p>
+        <p data-cn="我想理解神经回路如何实现计算。当不同的机制产生相同的行为时，我们该记录哪些神经元，又该怎样扰动它们，才能把这些机制区分开来？">I study how recurrent neural circuits compute. When different mechanisms produce the same behavior, which neurons should we record from or perturb to tell them apart?</p>
+      </div>
+      <div class="social">
+        <a href="mailto:25300180070@m.fudan.edu.cn" title="25300180070@m.fudan.edu.cn"><svg><use href="#mail"/></svg><span data-cn="邮箱">Email</span></a>
+        <a href="Zherui-Zhou-CV.pdf" target="_blank" rel="noopener"><svg><use href="#file"/></svg><span data-cn="简历">CV</span></a>
+        <a href="https://github.com/Kiriaya63" target="_blank" rel="noopener"><svg><use href="#git"/></svg>GitHub</a>
+        <a href="https://orcid.org/0009-0005-5321-7232" target="_blank" rel="noopener"><svg><use href="#orcid"/></svg>ORCID</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <div class="plot" tabindex="0" role="group" aria-label="Lorenz attractor. Drag or use arrow keys to rotate. Double click or press Home to reset.">
+        <canvas id="phase" aria-hidden="true"></canvas><canvas id="tracer" aria-hidden="true"></canvas>
+      </div>
+      <figcaption>
+        <button id="motion" aria-label="Pause"><svg><use href="#pause"/></svg></button>
+        <em data-cn="洛伦兹吸引子">Lorenz attractor</em>
+        <span class="middot">·</span>
+        <span id="hint" data-cn="拖动旋转">Drag to rotate</span>
+        <button id="reset" hidden data-cn="复位">Reset</button>
+        <button id="perturb" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 10h5c4 0 4-5 9-5h3M6 10c4 0 4 5 9 5h3"/></svg><span data-cn="施加扰动">Perturb</span></button>
+      </figcaption>
+      <div id="probe" hidden>
+        <div class="probe-key"><span data-cn="原轨迹">Original</span><span data-cn="扰动轨迹">Perturbed</span><output aria-live="off" id="distance"></output></div>
+        <p data-cn="初始时只把 x 增加 0.1，之后两条轨迹遵循相同的方程。">Both paths follow the same equations. Only the initial x differs by 0.1.</p>
+      </div>
+    </figure>
+  </section>
+  <section class="section" id="research" aria-labelledby="research-heading">
+    <h2 id="research-heading" data-cn="研究方向">Research</h2>
+    <div id="projects" class="projects"></div>
+  </section>
+  <section class="section" id="publications" aria-labelledby="pub-heading">
+    <h2 id="pub-heading" data-cn="论文与手稿">Publications <span>&amp; manuscripts</span></h2>
+    <div class="paper-head"><h3 data-cn="已发表">Peer-reviewed publication</h3></div>
+    <article class="paper">
+      <h4>Array-Based Ultrasound for Neurovascular Monitoring and Vascular Characterization</h4>
+      <p>Wang, Z., Zhu, G., Liu, K., Wang, R., Ge, M., <strong>Zhou, Z.</strong>, &amp; Xu, S.</p>
+      <div class="ref"><cite>IEEE Reviews in Biomedical Engineering</cite> · 2026</div>
+      <a class="text-link" target="_blank" rel="noopener" href="https://doi.org/10.1109/RBME.2026.3739250">DOI 10.1109/RBME.2026.3739250</a>
+    </article>
+    <div class="paper-head"><h3 data-cn="独作手稿">Sole-author manuscript</h3></div>
+    <article class="paper solo">
+      <h4>Robust Source Identification From Equality Queries</h4>
+      <p><strong>Zhou, Z.</strong> · 2026</p>
+      <div class="ref" data-cn="已投稿，尚未发表">Submitted for publication</div>
+      <div id="solo-link"></div>
+    </article>
+    <div id="manuscripts"></div>
+  </section>
+  <section class="section patents" id="patents" aria-labelledby="patents-heading">
+    <h2 id="patents-heading" data-cn="专利申请">Patent applications</h2>
+    <p class="patent-intro" data-cn="我作为共同发明人参与了以下四项专利申请。复旦大学于 2026 年提交申请，国家知识产权局已受理。">I am a co-inventor on four patent applications filed by Fudan University in 2026.</p>
+    <ul class="patent-list">
+      <li><span data-cn="深脑时间干涉刺激仿真">Deep-brain temporal interference stimulation simulation</span><span class="patent-id">CN 202611346597.4</span></li>
+      <li><span data-cn="基于 OCT 血管成像视频的卒中分类">Stroke classification from OCT angiography videos</span><span class="patent-id">CN 202611351220.8</span></li>
+      <li><span data-cn="基于不确定性门控的图像边缘检测">Uncertainty-gated image edge detection</span><span class="patent-id">CN 202611325164.0</span></li>
+      <li><span data-cn="基于条件扩散模型的锥形束 CT 前牙定位">Anterior tooth localization in cone-beam CT using conditional diffusion</span><span class="patent-id">CN 202611370697.0</span></li>
+    </ul>
+  </section>
+  <section class="section" id="experience" aria-labelledby="exp-heading">
+    <h2 id="exp-heading" data-cn="研究经历与教育背景">Experience <span>&amp; education</span></h2>
+    <div id="roles"></div>
+  </section>
+  <aside class="personal">
+    <h2 data-cn="科研之外">Outside the lab</h2>
+    <p data-cn="我从四岁开始学习钢琴，古典音乐也从那时起成为了我生活的一部分。平时喜欢打篮球、健身和看 NBA，是詹姆斯·哈登多年的球迷。">I started playing the piano at the age of four, and classical music has been a part of my life ever since. I also enjoy playing basketball, working out, and following the NBA — I've been a James Harden fan for years.</p>
+    <p data-cn="我喜欢电影和电视剧，《火线》是我最喜欢的作品之一。我也热衷于动画、漫画和电子游戏，尤其喜欢《合金装备 V》《上古卷轴 V：天际》和《博德之门 3》。">I love movies and TV shows, with <i>The Wire</i> being one of my personal favorites. I'm also into anime, manga, and video games. Some of my all-time favorites include <i>Metal Gear Solid V</i>, <i>The Elder Scrolls V: Skyrim</i>, and <i>Baldur's Gate 3</i>.</p>
+  </aside>
+</main>
+<footer class="shell">
+  <span>© 2026 Zherui Zhou</span>
+  <div class="end-contact"><a href="mailto:25300180070@m.fudan.edu.cn">25300180070@m.fudan.edu.cn</a><button id="copy" aria-label="Copy email"><svg><use href="#copy-icon"/></svg></button><span id="notice" role="status"></span></div>
+  <a href="#about" data-cn="回到顶部">Back to top</a>
+</footer>
+<dialog id="reader" aria-labelledby="project-title"><div class="dialog-body"><button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button><div id="project-copy"></div></div></dialog>
+</body>
+</html>
