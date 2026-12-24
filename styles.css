@@ -40,6 +40,8 @@ h1 span{display:inline-block;vertical-align:middle;font:400 .36em/1.3 "STSong","
 .field{font:italic clamp(1.12rem,1.62vw,1.46rem)/1.45 var(--serif);letter-spacing:-.018em;color:var(--teal);margin-top:8px}
 .bio{font-size:clamp(1.065rem,1.28vw,1.14rem);line-height:1.67;margin:24px 0 27px;max-width:535px;letter-spacing:.001em}
 .bio p+p{margin-top:13px}
+.bio .summer{font:italic 1rem/1.55 var(--serif);color:var(--teal);text-wrap:pretty}
+:lang(zh-CN) .bio .summer{font:normal .95rem/1.75 var(--sans)}
 .bio a,.text-link,.end-contact a,footer>a,.social a:hover,.more:hover{ text-decoration-line:underline;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,var(--teal) 41%,transparent);text-decoration-thickness:1px}
 .bio a:hover,.text-link:hover,.social a:hover,footer a:hover{text-decoration-color:currentColor}
 .social{gap:clamp(18px,2vw,28px);flex-wrap:wrap}
