@@ -64,6 +64,7 @@ const groups=[
 const roles=[
  [['Sep 2026 – present','2026 年 9 月至今'],['Undergraduate researcher with Prof. Peng Yuan','本科科研 · 袁鹏老师课题组'],['Institute for Translational Brain Research, Fudan University','复旦大学脑科学转化研究院（ITBR）']],
  [['Jan 2026 – present','2026 年 1 月至今'],['Undergraduate researcher with Prof. Shumao Xu','本科科研 · 许树茂老师课题组'],['Institute of Science and Technology for Brain-inspired Intelligence, Fudan University','复旦大学类脑智能科学与技术研究院（ISTBI）']],
+ [['Jul – Aug 2026','2026 年 7 月至 8 月'],['Audit Intern','审计实习生'],['KPMG','毕马威（KPMG）']],
  [['2025 – 2029 (expected)','2025 年入学，预计 2029 年毕业'],['Fudan University, Shanghai','复旦大学，上海'],['Dual bachelor’s degree program in Mathematics and Applied Mathematics and Artificial Intelligence','数学与应用数学、人工智能双学士学位项目']]
 ];
 function setLabel(el,text){ el.title=text; el.setAttribute('aria-label',text) }
